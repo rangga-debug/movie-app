@@ -2,6 +2,8 @@
 
 @section('content')
 
+<h2>Daftar Movie Terbaik</h2>
+
 <form action="/movies" method="POST">
     @csrf
 
